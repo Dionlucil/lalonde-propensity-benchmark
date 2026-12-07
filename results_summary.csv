@@ -1,0 +1,7 @@
+,estimate,boot_se,ci_low,ci_high,gap_to_benchmark,ci_covers_benchmark
+naive difference,-15205.0,666.0,-16578.0,-13991.0,-16999.0,False
+regression adjustment,275.0,862.0,-1471.0,1949.0,-1519.0,True
+IPW (ATT weights),2768.0,935.0,680.0,4332.0,973.0,True
+doubly robust (AIPW),2685.0,949.0,682.0,4536.0,891.0,True
+propensity matching (1-NN),1637.0,1298.0,-1263.0,3848.0,-157.0,True
+randomised benchmark,1794.0,663.0,558.0,3161.0,0.0,True

@@ -1,0 +1,6 @@
+,estimate
+naive difference,-6417.0
+regression adjustment,711.0
+IPW (ATT weights),2738.0
+doubly robust (AIPW),2356.0
+propensity matching (1-NN),643.0
